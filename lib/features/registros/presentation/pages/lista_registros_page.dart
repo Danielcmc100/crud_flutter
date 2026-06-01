@@ -63,7 +63,7 @@ class _ListaRegistrosPageState extends State<ListaRegistrosPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Registros de Avaliacao')),
+      appBar: AppBar(title: const Text('Registros de Avaliação')),
       body: _registros.isEmpty
           ? const Center(child: Text('Nenhum registro cadastrado.'))
           : ListView.builder(
